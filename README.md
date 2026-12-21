@@ -1,16 +1,16 @@
-## Hi there 👋
+:::writing{variant="standard" id="48321"}
+# hi, i'm 04mm
 
-<!--
-**04mm/04mm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i make things by telling claude to make things.
 
-Here are some ideas to get you started:
+- professional prompter
+- unpaid claude supervisor
+- 100% ai generated code
+- 0% understanding of my own codebase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+if it works, claude did it.
+
+if it breaks, also claude.
+
+discord:04bd
+:::
