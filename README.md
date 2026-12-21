@@ -6,7 +6,7 @@ i make things by telling claude to make things.
 - professional prompter
 - unpaid claude supervisor
 - 100% ai generated code
-- 0% understanding of my own codebase
+- i can kinda read code 
 
 if it works, claude did it.
 
