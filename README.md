@@ -1,4 +1,4 @@
-:::writing{variant="standard" id="48321"}
+
 # hi, i'm 04mm
 
 i make things by telling claude to make things.
@@ -13,4 +13,3 @@ if it works, claude did it.
 if it breaks, also claude.
 
 discord:04bd
-:::
